@@ -145,12 +145,72 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
+| AUTH-01 | Phase 2 | Pending |
+| AUTH-02 | Phase 2 | Pending |
+| AUTH-03 | Phase 2 | Pending |
+| AUTH-04 | Phase 2 | Pending |
+| AUTH-05 | Phase 2 | Pending |
+| AUTH-06 | Phase 2 | Pending |
+| CAM-01 | Phase 1 | Pending |
+| CAM-02 | Phase 1 | Pending |
+| CAM-03 | Phase 1 | Pending |
+| CAM-04 | Phase 1 | Pending |
+| CAM-05 | Phase 1 | Pending |
+| CAM-06 | Phase 1 | Pending |
+| CAM-07 | Phase 1 | Pending |
+| CAM-08 | Phase 1 | Pending |
+| CAM-09 | Phase 1 | Pending |
+| ATT-01 | Phase 2 | Pending |
+| ATT-02 | Phase 2 | Pending |
+| ATT-03 | Phase 2 | Pending |
+| ATT-04 | Phase 2 | Pending |
+| ATT-05 | Phase 2 | Pending |
+| ATT-06 | Phase 2 | Pending |
+| ECON-01 | Phase 3 | Pending |
+| ECON-02 | Phase 3 | Pending |
+| ECON-03 | Phase 3 | Pending |
+| ECON-04 | Phase 3 | Pending |
+| ECON-05 | Phase 3 | Pending |
+| ECON-06 | Phase 3 | Pending |
+| ECON-07 | Phase 3 | Pending |
+| ECON-08 | Phase 3 | Pending |
+| GYM-01 | Phase 4 | Pending |
+| GYM-02 | Phase 4 | Pending |
+| GYM-03 | Phase 4 | Pending |
+| GYM-04 | Phase 4 | Pending |
+| GYM-05 | Phase 4 | Pending |
+| GYM-06 | Phase 4 | Pending |
+| GYM-07 | Phase 6 | Pending |
+| DEC-01 | Phase 5 | Pending |
+| DEC-02 | Phase 5 | Pending |
+| DEC-03 | Phase 5 | Pending |
+| DEC-04 | Phase 5 | Pending |
+| DEC-05 | Phase 5 | Pending |
+| DEC-06 | Phase 5 | Pending |
+| DEC-07 | Phase 5 | Pending |
+| MED-01 | Phase 4 | Pending |
+| MED-02 | Phase 4 | Pending |
+| MED-03 | Phase 4 | Pending |
+| PROG-01 | Phase 3 | Pending |
+| PROG-02 | Phase 3 | Pending |
+| PROG-03 | Phase 6 | Pending |
+| SOC-01 | Phase 7 | Pending |
+| SOC-02 | Phase 7 | Pending |
+| SOC-03 | Phase 7 | Pending |
+| SOC-04 | Phase 7 | Pending |
+| RANK-01 | Phase 6 | Pending |
+| RANK-02 | Phase 6 | Pending |
+| RANK-03 | Phase 7 | Pending |
+| RANK-04 | Phase 6 | Pending |
+| RANK-05 | Phase 6 | Pending |
+| RANK-06 | Phase 6 | Pending |
+| RANK-07 | Phase 6 | Pending |
 
 **Coverage:**
 - v1 requirements: 60 total
-- Mapped to phases: 0
-- Unmapped: 60 ⚠️
+- Mapped to phases: 60
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-11-26*
-*Last updated: 2026-11-26 after initial definition*
+*Last updated: 2026-11-26 after roadmap creation*
