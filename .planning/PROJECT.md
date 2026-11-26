@@ -88,6 +88,7 @@ One daily push-up attempt, counted accurately by the camera, that visibly grows 
 - **Platform**: Web only, works on mobile and desktop browsers — no install
 - **Fairness**: Rankings must keep measuring training, not spending — rules out pay-to-win mechanics
 - **Integrity**: One attempt per day must be enforced server-side, not just in the UI
+- **Graphics**: Gym scene built with Three.js (not PixiJS) — author's choice; needs 3D (glTF) machine assets in four visual states
 
 ## Key Decisions
 
@@ -100,6 +101,8 @@ One daily push-up attempt, counted accurately by the camera, that visibly grows 
 | Weekly ranking counts coins including bonuses | Rewards consistency (streaks count) | — Pending |
 | Rankings global with friends-only filter | Competition with everyone, social circle one tap away | — Pending |
 | No monetization in v1 | Validate the core loop first; protect ranking fairness | — Pending |
+| Gym rendered with Three.js (three 0.187 + @react-three/fiber 9 + drei), replacing the researched PixiJS option | Author's choice: a 3D gym; R3F 9 peers with React 19 (<19.4) | — Pending |
+| MediaPipe Tasks Vision runs in the browser with wasm + model self-hosted on our domain | No runtime dependency on Google's CDN, pinned versions, camera video never leaves the device | — Pending |
 
 ## Evolution
 
