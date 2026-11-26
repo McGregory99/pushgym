@@ -44,7 +44,7 @@ One daily push-up attempt, counted accurately by the camera, that visibly grows 
 **Decay**
 - [ ] Missing days drives decay on the **most recently bought** non-broken machine: day 1 missed → dimmed, day 2 → greyish, day 3 → broken forever
 - [ ] Decay continues in **3-day cycles**: day 4 the next most recent machine starts dimming, greyish on day 5, broken on day 6, and so on
-- [ ] Training again before a machine breaks restores dimmed/greyish machines to shining (assumption — only broken is permanent)
+- [ ] Training again before a machine breaks restores dimmed/greyish machines to shining (confirmed — only broken is permanent)
 - [ ] A broken machine's cost no longer counts toward gym value
 
 **Social & rankings**
@@ -95,6 +95,7 @@ One daily push-up attempt, counted accurately by the camera, that visibly grows 
 |----------|-----------|---------|
 | Decay targets the most recently bought machine | Predictable: you know what you're risking | — Pending |
 | Decay repeats in 3-day cycles per machine | Steady, legible erosion rather than instant wipe-out | — Pending |
+| Training before a machine breaks restores it to shining | The dim/greyish days are a grace window; only broken is permanent | — Pending |
 | Bonuses add, not multiply | Linear growth, easy to understand and balance; long streaks don't blow up the economy | — Pending |
 | Weekly ranking counts coins including bonuses | Rewards consistency (streaks count) | — Pending |
 | Rankings global with friends-only filter | Competition with everyone, social circle one tap away | — Pending |
