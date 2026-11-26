@@ -101,6 +101,10 @@ One daily push-up attempt, counted accurately by the camera, that visibly grows 
 | Weekly ranking counts coins including bonuses | Rewards consistency (streaks count) | — Pending |
 | Rankings global with friends-only filter | Competition with everyone, social circle one tap away | — Pending |
 | No monetization in v1 | Validate the core loop first; protect ranking fairness | — Pending |
+| Sign-in by magic link only (plus 6-digit code fallback) | No passwords, lowest friction without third-party providers | — Pending |
+| Day boundary at the user's local midnight, timezone change cooldown | Natural for users; cooldown blocks timezone-hopping for a second attempt | — Pending |
+| Weekly ranking resets Monday 00:00 UTC for everyone | One instant keeps the global board comparable | — Pending |
+| Cheap-machine "shield" accepted | Costs coins and space, only shields one 3-day cycle | — Pending |
 | Gym rendered with Three.js (three 0.187 + @react-three/fiber 9 + drei), replacing the researched PixiJS option | Author's choice: a 3D gym; R3F 9 peers with React 19 (<19.4) | — Pending |
 | MediaPipe Tasks Vision runs in the browser with wasm + model self-hosted on our domain | No runtime dependency on Google's CDN, pinned versions, camera video never leaves the device | — Pending |
 
